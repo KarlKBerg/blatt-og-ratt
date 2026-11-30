@@ -361,3 +361,7 @@ section {
 .buy-container img {
   width: 20rem;
 }
+.no-concert {
+  font-size: 1.6rem;
+  text-align: center;
+}
