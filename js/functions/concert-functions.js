@@ -38,4 +38,14 @@ export function displayConcerts() {
     leftInfo.appendChild(dateSpan);
     leftInfo.appendChild(name);
   });
+    if (concerts.length === 0) {
+    const container = document.querySelector(".concerts-container");
+    if (!container) return;
+    container.innerHTML = "";
+    const noConcert = document.createElement("p");
+    noConcert.classList.add("no-concert");
+    noConcert.textContent =
+      "Ingen konserter foreløpig, følg med her for neste konsert!";
+    container.appendChild(noConcert);
+  }
 }
