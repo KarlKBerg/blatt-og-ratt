@@ -28,7 +28,11 @@ export function displayConcerts() {
 
     const tickets = document.createElement("a");
     tickets.classList.add("tickets");
-    tickets.textContent = "BILETTER";
+    if (concert.tickets === "") {
+      tickets.textContent = "KOMMER SNART";
+    } else {
+      tickets.textContent = "BILETTER";
+    }
     tickets.href = concert.tickets;
 
     container.appendChild(div);
@@ -38,7 +42,7 @@ export function displayConcerts() {
     leftInfo.appendChild(dateSpan);
     leftInfo.appendChild(name);
   });
-    if (concerts.length === 0) {
+  if (concerts.length === 0) {
     const container = document.querySelector(".concerts-container");
     if (!container) return;
     container.innerHTML = "";
