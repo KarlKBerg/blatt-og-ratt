@@ -11,4 +11,10 @@ export let concerts = [
     place: "Salangen",
     tickets: "",
   },
+   {
+    date: "14. August 2027",
+    name: "Nordre Seiland Bygdefestival",
+    place: "Seiland",
+    tickets: "",
+  },
 ];
