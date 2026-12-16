@@ -1,6 +1,6 @@
 export let concerts = [
   {
-    date: "11. Desember 2026",
+    date: "11. Desember 2027",
     name: "Finnsnes kulturhus TBA",
     place: "Finnsnes",
     tickets: "",
